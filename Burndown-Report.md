@@ -26,7 +26,7 @@
 ###Sprint 3
 * Create & Test R Script and Store in DB 1h
 * Run Test R Script from Application 2h
-* Create Tables and store Data in DB 1h
+* Create Tables and store Flat Files in DB 1h
 * Create Forms in Application GUI that Correspond to Attributes 3h
 * Build templates to convert C# arrays into R dataframes. 2h
 
