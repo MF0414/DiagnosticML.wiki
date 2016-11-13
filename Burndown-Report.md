@@ -26,10 +26,10 @@
 ###Sprint 3
 * Researched R.net language structure. ****1h
 * Create & Test R Script and Store in DB 1h/1h
-* Run Test R Script from Application 2h
+* Run Test R Script from Application 2h/3h
 * Create Suite of R Helper Functions 2h
 * Create Tables and store Flat Files in DB 1h
-* Create Forms in Application GUI that Correspond to Attributes 3h
+* Create Forms in Application GUI that Correspond to Attributes 3h/3h so far
 * Build templates to convert C# arrays into R dataframes. 2h
 
 ***
