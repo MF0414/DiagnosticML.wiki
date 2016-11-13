@@ -28,7 +28,7 @@
 * Create & Test R Script and Store in DB 1h/1h
 * Run Test R Script from Application 2h actual: 3h 30min
 * Create Suite of R Helper Functions 2h
-* Create Tables and store Flat Files in DB 1h
+* Create Tables and store Flat Files in DB 30m/1h had to reformat one of the data sets.
 * Create Forms in Application GUI that Correspond to Attributes 1h/2h
 * Connect Javascript and CSS to Forms 1h/1h
 * Form Button Functionality 2h/30min
