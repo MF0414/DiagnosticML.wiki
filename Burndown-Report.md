@@ -27,11 +27,12 @@
 * Researched R.net language structure. ****1h
 * Create & Test R Script and Store in DB 1h/1h
 * Run Test R Script from Application 2h actual: 3h 30min
-* Create Suite of R Helper Functions 2h
 * Create Tables and store Flat Files in DB 30m/1h had to reformat one of the data sets.
 * Create Forms in Application GUI that Correspond to Attributes 1h/2h
 * Connect Javascript and CSS to Forms 1h/1h
-* Form Button Functionality 3h/1h
+* Form Button Selection Functionality 3h/4h
+* Submit Button Functionality 1h
+* Send form info to R Function and Print results 2h
 * Build templates to convert C# arrays into R dataframes. 2h/0h (was not necessary in new version of R.Net)
 
 ***
@@ -41,6 +42,7 @@
 * Store Scripts in DB. 1h
 * Connect scripts to GUI. 1h
 * Test accuracy of Classifier. 1h
+* Create Suite of R Helper Functions 2h
 * Make improvements if necessary.
 
 
