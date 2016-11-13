@@ -29,8 +29,10 @@
 * Run Test R Script from Application 2h actual: 3h 30min
 * Create Suite of R Helper Functions 2h
 * Create Tables and store Flat Files in DB 1h
-* Create Forms in Application GUI that Correspond to Attributes 3h
-* Build templates to convert C# arrays into R dataframes. 2h (was not necessary in new version of R.Net)
+* Create Forms in Application GUI that Correspond to Attributes 1h/2h
+* Connect Javascript and CSS to Forms 1h/1h
+* Form Button Functionality 2h/30min
+* Build templates to convert C# arrays into R dataframes. 2h/0h (was not necessary in new version of R.Net)
 
 ***
 
