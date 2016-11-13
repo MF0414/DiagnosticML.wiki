@@ -31,7 +31,7 @@
 * Create Tables and store Flat Files in DB 30m/1h had to reformat one of the data sets.
 * Create Forms in Application GUI that Correspond to Attributes 1h/2h
 * Connect Javascript and CSS to Forms 1h/1h
-* Form Button Functionality 2h/30min
+* Form Button Functionality 3h/1h
 * Build templates to convert C# arrays into R dataframes. 2h/0h (was not necessary in new version of R.Net)
 
 ***
