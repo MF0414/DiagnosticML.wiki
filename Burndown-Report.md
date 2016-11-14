@@ -32,10 +32,10 @@
 * Connect Javascript and CSS to Forms 1h/1h30min
 * Form Button Selection Functionality 3h/4h
 * CSS Hidden Class Functionality 0h/1h
-* Try to Fix Azure Error 0h/1h
+* Try to Fix Azure Error 0h/1h30min
 * Build templates to convert C# arrays into R dataframes. 2h/0h (was not necessary in new version of R.Net)
 
-Total Time Spent: 16.5 hours
+Total Time Spent: 17 hours
 
 ***
 
