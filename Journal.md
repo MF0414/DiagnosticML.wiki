@@ -68,9 +68,9 @@ November 13
 ***
 
 
-I originally conceived of adding radio buttons that would show either the pre-1996 form or the post-1996 form depending on the selection. This took much more time than I expected. I found that (for the most of the time) a javascript file can only edit certain elements in the html hierarchy. I may just end up making two pages, one for each classifier, because this has been a black hole of resources. 4h
-
-I edited the css to try to create a hidden class to help execute the hiding of non-selected forms. Worked unpredictably. 1h
+*I originally conceived of adding radio buttons that would show either the pre-1996 form or the post-1996 form depending on the selection. This took much more time than I expected. I found that (for the most of the time) a javascript file can only edit certain elements in the html hierarchy. I may just end up making two pages, one for each classifier, because this has been a black hole of resources. 4h
+*I edited the css to try to create a hidden class to help execute the hiding of non-selected forms. Worked unpredictably. 1h
+*Azure classifier page now returns an error. I looked for a cause and I still can't figure out what the problem is because the app works on local tests. It may be related to billing. 1h
 
 
 
