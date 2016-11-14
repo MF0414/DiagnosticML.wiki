@@ -6,8 +6,9 @@
 [Click Here](https://docs.google.com/a/mail.gvsu.edu/presentation/d/1jGVP67Y0R3hENUgddvcKUT5RnDU_CXymnk65wGfkIAM/edit?usp=sharing)
 ***
 
-## Sprint 2 Report
-Sprint X Report (Prepared by: Scrum Manager)
+
+## Sprint 3 Report
+
 
 
 * **Progress Reflection:** 
