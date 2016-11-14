@@ -43,3 +43,32 @@ October 31st
 
 I created a new Github repository, linked the Visual Studio Solution to it and committed it to master. I set up my repository as the source for the Azure Deployment and pulled from Github. The website was thus deployed non-locally. 2h
 I began to move all of the old material from the project google drive shared with my old partner to the Github Wiki.2h
+
+#Sprint 3
+
+November 11
+***
+
+
+I spent time researching the R.Net language structure. There was recently a new release and the need to create templates to convert arrays to R vectors has been eliminated. 1h
+I created an R script that returns the max, min, and mean of a given vector. I stored this in a new DB table called R_Functions. I found when I tried to use a function called median it would not work because it didn't have access to certain R packages. Need to fix that in the future. 1h 
+I wrote C# code using R.net to fetch, evaluate , and execute the function. When I tried to test it, I found that it could not evaluate the statement because I had not entered line breaks in the data base. After I did this, it worked perfectly. 3h30min
+
+November 12
+***
+
+
+I created tables for the flat files in the database. I had to reformat one of them because it was unreadable for some reason. Doing the process again fixed it. 1h
+I began to create 2 separate forms to correspond to the attributes in  the data sets. I began with a .aspx file and after working in that, I realized I could do it easier in the view cshtml using html directly in the view with an accessory javascript file. This involved some reworking of the code. 2h30min
+I connected javascript and css to code and edited css to look more presentable but not finished. 1h30min
+
+November 13
+***
+
+
+I originally conceived of adding radio buttons that would show either the pre-1996 form or the post-1996 form depending on the selection. This took much more time than I expected. I found that (for the most of the time) a javascript file can only edit certain elements in the html hierarchy. I may just end up making two pages, one for each classifier, because this has been a black hole of resources. 4h
+
+I edited the css to try to create a hidden class to help execute the hiding of non-selected forms. Worked unpredictably. 1h
+
+
+
