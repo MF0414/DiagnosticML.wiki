@@ -54,6 +54,7 @@ I spent time researching the R.Net language structure. There was recently a new 
 I created an R script that returns the max, min, and mean of a given vector. I stored this in a new DB table called R_Functions. I found when I tried to use a function called median it would not work because it didn't have access to certain R packages. Need to fix that in the future. 1h 
 I wrote C# code using R.net to fetch, evaluate , and execute the function. When I tried to test it, I found that it could not evaluate the statement because I had not entered line breaks in the data base. After I did this, it worked perfectly. 3h30min
 
+
 November 12
 ***
 
@@ -61,6 +62,7 @@ November 12
 I created tables for the flat files in the database. I had to reformat one of them because it was unreadable for some reason. Doing the process again fixed it. 1h
 I began to create 2 separate forms to correspond to the attributes in  the data sets. I began with a .aspx file and after working in that, I realized I could do it easier in the view cshtml using html directly in the view with an accessory javascript file. This involved some reworking of the code. 2h30min
 I connected javascript and css to code and edited css to look more presentable but not finished. 1h30min
+
 
 November 13
 ***
