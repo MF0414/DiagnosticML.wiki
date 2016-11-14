@@ -73,4 +73,8 @@ November 13
 * Azure classifier page now returns an error. I looked for a cause and I still can't figure out what the problem is because the app works on local tests. It may be related to billing. 1h
 
 
+November 14
+***
+* I found that the problem is coming from connection to the database. When I restart the app, it will at times work, and other times not. 30min
+
 
