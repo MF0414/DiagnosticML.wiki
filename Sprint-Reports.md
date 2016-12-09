@@ -20,3 +20,7 @@ As mentioned before, there was some unplanned overhead to learning R.net. Howeve
 * **Conclusion:**
 I am still getting along with myself. Communication with me could not be better. No merge conflicts. I am feeling a bit of pressure having to master all topics that this project concerns without a little help from a partner. However, I've put a lot of work in and will continue to and I am confident that the project will be completed as specified. 
 ***
+
+## Sprint 4 Slides
+[Click Here](https://docs.google.com/a/mail.gvsu.edu/presentation/d/1PRCvyRFngCZel_nbbEceyMFwcppcqWvbsPGH6wQ3H_I/edit?usp=sharing)
+***
