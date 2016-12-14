@@ -78,3 +78,45 @@ November 14
 * I found that the problem is coming from connection to the database. When I restart the app, it will at times work, and other times not. 30min
 
 
+#Sprint 4
+
+December 1st
+***
+* The problem is not coming from the database. I figured out how to change to code to allow verbose error messaging and it turns out that Azure cannot find the installation of R base. 3h
+*The support boards for R.net suggested installing both 32 and 64 bit binaries of R and making sure the path was including them. I tried this in several ways and times and it did not fix it. 3h
+* Apparently this is a known issue and R.net relies on volunteers so there is little chance of real assistance. I have decided to build classifiers from scratch to ensure functionality. I began researching the best option. 4h 
+
+
+December 3rd
+***
+* I found that much of my MVC implementation was just plain wrong. I spent all day looking over tutorials and trying to fix my mistakes. I realized that I had been consistently trying to do the work of 2 views/models/controllers in one and it was starting to show problems. 9h
+
+December 4th
+***
+
+* I have what I believe is a more robust version of the MVC after some final touches. 3h
+* I tried getting R to work on azure one last time. It did not. 1h
+* I began building the classifiers. I started by preprocessing the data sets using set logic to find standard statistical metrics needed for bayesian classification. 5h
+
+December 5th
+***
+
+* I kept working on writing the classifier logic in C#, using the pre-proccessed data stored in the DB. Finished at the end of the night.9h
+
+
+December 6th
+***
+
+* I created both results views so I could begin testing the classifiers. 1h
+* I sent back test results I knew the answers to check for functionality. 1h
+* I took the 50 test cases for each and tested them all on their respective classifier. 4h
+* I began adding highcharts.net and built 4 results charts and added them to the view controller.3h
+
+December 7th
+***
+
+*I finished up the results charts. 1h
+*I wrote the about section and cleaned up small graphical errors on the website. 45min 
+
+
+Total Time for Sprint 4:  45h45min 
